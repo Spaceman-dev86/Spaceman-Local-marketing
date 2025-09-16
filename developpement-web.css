@@ -1,0 +1,263 @@
+/* Section presta web */
+.presta-row{
+  display:grid;
+  grid-template-columns: 1fr 1fr 2fr; /* lune | parenthèse | texte */
+  align-items:center;              
+  gap: clamp(16px, 4vw, 40px);    /* espace entre les deux colonnes */
+  max-width: 100%;
+  margin: 0 auto 10px;
+  min-height: auto;               /* assure une zone de centrage confortable */
+}
+
+.presta-web {
+  position: relative;
+  color: #341c44;
+  min-height: 100vh;
+  padding: 30px 20px;
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Titre principal */
+.main-title {
+  margin-bottom: 20px;
+}
+
+/* Conteneur lune + titres */
+.conteneur-lune {
+  position: relative;
+  width: clamp(220px, 12px, 300px);
+  height: clamp(220px, 12px, 300px);
+  margin-left: 0px; /* décalé sur la gauche */
+  flex: 0 0 200px; 
+}
+
+.lune {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.lune img {
+  width: 240px;
+}
+
+/* Orbit = cercle imaginaire autour de la lune */
+.orbit {
+  position: absolute;
+  top: 70%;
+  left: 50%;
+  width: 85%;
+  height: 85%;
+  margin: -150px 0 0 -150px; /* centrage */
+  border-radius: 50%;
+  pointer-events: none;
+  text-align: left;
+}
+
+/* Styles communs pour les items */
+.orbit .item {
+  position: absolute;
+  width: 200px;
+  text-align: left;
+  transform-origin: 150px center; /* distance depuis le centre */
+}
+
+/* Placement en arc de cercle */
+.item1 { top: 0; left: 50%; transform: rotate(-60deg) translateX(150px) rotate(60deg); }
+.item2 { top: 20%; left: 90%; transform: rotate(-30deg) translateX(150px) rotate(30deg); }
+.item3 { top: 50%; left: 100%; transform: rotate(0deg) translateX(150px) rotate(0deg); }
+.item4 { top: 80%; left: 90%; transform: rotate(30deg) translateX(150px) rotate(-30deg); }
+.item5 { top: 100%; left: 50%; transform: rotate(60deg) translateX(150px) rotate(-60deg); }
+
+/* Section finale */
+.parenthese {
+  font-size: 180px;   /* taille de la parenthèse */
+  font-weight: bold;
+  line-height: 1;
+  text-align: center;
+}
+
+.details {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  padding-left: 0px;
+  border-radius: 15px;
+  max-width: 100%;
+  text-align: left;
+  margin-right: 50px;
+  margin-left: -100px;
+}
+
+/* Section presta web */
+/* Section processus de création de votre site web */
+.cre-web {
+  background: white;
+  padding: 50px;
+  text-align: center;
+}
+
+.cre-web h1 {
+  color: #01295b;
+  margin-bottom: 40px;
+}
+
+.ligne {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+.ligne.center {
+  justify-content: center; /* vraiment centré */
+}
+
+.card {
+  border: 2px solid #01295b;
+  border-radius: 50px;
+  padding: 15px 25px;
+  flex: 1;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  max-width: 600px;
+}
+
+.toggle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  background: none;
+  border: none;
+  color: #01295b;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.toggle .plus {
+  font-size: 24px;
+  font-weight: bold;
+  transition: transform 0.3s;
+}
+
+.content {
+  color: #01295b;
+  margin-top: 15px;
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transition: all 0.4s ease-in-out;
+  text-align: left;
+}
+
+.card.active .content {
+  max-height: 500px; /* assez grand pour contenir le texte */
+  opacity: 1;
+}
+.card.active .toggle .plus {
+  content: "-";
+}
+
+/* Section processus de création de votre site web */
+/* contact */
+.contact-astronaut {
+  background-color: white;
+  padding: 40px 20px;
+  min-height: 80vh;
+}
+
+.contact-content {
+  position: relative;
+  max-width: 90%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-left {
+  position: absolute;
+  right: 75%;
+  top: 65%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.contact-left img {
+  width: 35vw;
+  height: auto;
+}
+
+.contact-right {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.contact-right h2 {
+  font-size: 2.9em;
+  font-weight: 1000;
+  color: #341c44;
+  margin-bottom: 20px;
+}
+
+.contact-right h3 {
+  font-size: 1.2em;
+  color: #341c44;
+  margin-bottom: 60px;
+}
+
+.contact-form {
+  margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+  width: 82%;
+  margin: 0 auto 40px auto;
+}
+
+.form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-fields input {
+  padding: 20px;
+  padding-left: 40px;
+  border: none;
+  border-radius: 25px;
+  background-color: #73607e;
+  font-size: 1em;
+  color: white;
+  font-weight: bold;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+}
+
+.form-fields input::placeholder {
+  color: white;
+  font-weight: bold;
+}
+
+.message-field textarea {
+  width: 100%;
+  height: 222px;
+  padding: 20px;
+  border: none;
+  border-radius: 25px;
+  background-color: #73607e;
+  font-size: 1em;
+  color: white;
+  font-weight: bold;
+  resize: none;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+}
+
+.message-field textarea::placeholder {
+  color: white;
+  font-weight: bold;
+}
+
+/* contact */

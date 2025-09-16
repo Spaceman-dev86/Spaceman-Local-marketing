@@ -1,0 +1,640 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-x: hidden;
+}
+.head {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* prend toute la hauteur de l'écran */
+  overflow: hidden;
+}
+#header-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* remplit le header */
+  z-index: 0;
+}
+/* ---- Navigation ---- */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  z-index: 1000;
+  color: white;
+  background-color: transparent; /* Complètement transparent au départ */
+  transition: all 0.4s ease; /* Transition fluide pour tous les changements */
+}
+.nav-links{
+  margin-right: 80px;
+  font-weight: bold;
+}
+.nav-links a {
+  margin-left: 30px;
+  color: inherit;
+}
+/* Logo caché par défaut */
+.logo {
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: all 0.4s ease;
+}
+/* État sticky : background violet + logo visible */
+.navbar.sticky {
+  background-color: rgba(52, 28, 68, 0.95); /* Background violet opaque */
+  padding: 15px 30px; /* Padding légèrement réduit */
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.2); /* Ombre subtile */
+  backdrop-filter: blur(10px); /* Effet de flou moderne */
+}
+.navbar.sticky .logo {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---- Hero content ---- */
+.hero-content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* accueil-introduction */
+.accueil-introduction-new {
+    width: 100%;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 0 0 20px 0 !important;
+}
+
+.astronauts-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin-top: -10%;
+}
+
+.astronaut-left {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-left: -15%;
+}
+
+.astronaut-left img {
+    width: 35vw;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.astronaut-left .astronaut-text {
+    width: 40%;
+    text-align: left;
+    margin-left: -15%;
+}
+
+.astronaut-right {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-direction: row-reverse;
+    margin-right: -15%;
+}
+
+.astronaut-right img {
+    width: 40vw;
+    height: auto;
+    flex-shrink: 0;
+    margin-top: 25%;
+}
+
+.astronaut-right .astronaut-text {
+    width: 40%;
+    text-align: right;
+    margin-right: -25%;
+    margin-top: 25%;
+}
+
+.center-content {
+    text-align: center;
+    max-width: 800px;
+    margin-bottom: 5%;
+    margin-top: -5%;
+}
+
+.center-content .astronautes {
+    font-family: 'Montserrat', sans-serif;
+    font-style: italic;
+    font-size: 2.7em;
+    font-weight: 300;
+    margin-left: 55%;
+}
+
+.center-content h1 {
+    font-weight: bold;
+    font-size: 2.7em;
+    margin: 0.5rem 0;
+    line-height: 1.2;
+}
+
+.center-content h3 {
+    font-weight: bold;
+    font-size: 2.2em;
+    margin-top: 10%;
+    line-height: 1.2;
+}
+
+.marketing-red {
+    color: #e74c3c;
+}
+
+.webdesign-blue {
+    color: #3498db;
+}
+/* accueil introduction*/
+/* section présentation*/
+.presentation h1{
+  font-weight: bold;
+  font-size: 10em;
+  margin-top: -70px;
+}
+
+.presentation {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: -40px;
+    padding: 80px 20px;
+    position: relative;
+}
+
+.presentation-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.text-center {
+    text-align: center;
+    margin: 50px auto;
+    margin-bottom: 80px;
+}
+
+.text-center h2 {
+    font-size: 2em;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.text-center h3 {
+  font-size: 2em;
+  font-weight: 900;
+  margin-bottom: 20px;
+}
+
+.images-row {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin-top: -20%;
+}
+
+.duo-image {
+    width: 25vw;
+    height: auto;
+    max-width: 300px;
+}
+
+.etape-3-image {
+    width: 12vw;
+    height: auto;
+    max-width: 300px;
+    margin-right: 6%;
+}
+/* section présentation*/
+/* base de control*/
+.base-control {
+    position: relative;
+    background-image: url('images/hd.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 20px;
+    min-height: 80vh;
+}
+
+.base-control h1 {
+    font-weight: bold;
+    font-size: 3.2em;
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.base-control h2 {
+    font-weight: bold;
+    font-size: 2.3em;
+    color: white;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.case {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+    width: 100%;
+    align-items: stretch;
+}
+.case > div {
+    display: flex;        /* <--- ajoute ça */
+    flex-direction: column;
+    height: 100%;         
+    padding: 20px;            
+}
+.violet {
+  background-color: rgba(115, 96, 126, 0.8);
+  margin-bottom: 20px;
+  border-radius: 5%;
+}
+.claire {
+  background-color: rgba(149, 133, 159, 0.8);
+  margin-bottom: 20px;
+  border-radius: 5%;
+}
+.gris {
+  background-color: rgba(182, 172, 189, 0.8);
+  padding-bottom: 50px;
+  border-radius: 5%;
+}
+.case h2 {
+  font-weight: bold;
+  color: white;
+  text-align: center;
+  margin: 20px 0;
+}
+.case ul , li{
+  font-weight: bold;
+  color: white;
+  text-align: left;
+  margin-left: 10%;
+}
+/* base de control*/
+
+/* portfolio */
+.portfolio-section-photos {
+  background-color: #341c44;
+  width: 100%;
+  padding: 60px 40px;
+}
+
+.portfolio-section-photos h2 {
+  color: white;
+  margin-bottom: 50px;
+  text-align: center;
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+.grid-paysages {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 250px);
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grid-paysages img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: grayscale(100%);
+}
+
+.lien-conteneur-photo {
+  position: relative;
+  cursor: pointer;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.lien-conteneur-photo:hover img {
+  transform: scale(1.05);
+  filter: grayscale(0%);
+}
+
+.photo-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: white;
+  background-color: rgba(68, 67, 70, 0.8);
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.lien-conteneur-photo:hover .photo-hover {
+  display: flex;
+}
+
+/* Popup Styles */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 10000;
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background-color: white;
+  padding: 0;
+  border-radius: 15px;
+  max-width: 800px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.popup-close {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  z-index: 10;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.popup-close:hover {
+  color: #ddd;
+}
+
+.popup-header {
+  position: relative;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px 15px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 15px 15px 0 0;
+}
+
+.popup-header h1 {
+  position: relative;
+  z-index: 2;
+  color: white;
+  font-size: 2.5em;
+  font-weight: bold;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+  margin: 0;
+}
+
+.popup-logo {
+  position: absolute;
+  left: 30px;
+  bottom: -30px;
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  border: 4px solid white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  z-index: 3;
+}
+
+.popup-body {
+  padding: 50px 40px 40px 40px;
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.popup-content-left {
+  flex: 1;
+}
+
+.popup-content-right {
+  flex: 1.5;
+}
+
+.popup-body h2 {
+  color: #6b46c1;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+.popup-body ul {
+  list-style: none;
+  padding: 0;
+  margin: -10px;
+}
+
+.popup-body li {
+  margin-bottom: 15px;
+  padding: 15px;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-left: 5px solid #6b46c1;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  font-size: 1em;
+  color: #423f3f;
+  line-height: 1.6;
+  font-weight: normal;
+}
+
+.popup-body li:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.popup-body li strong {
+  color: #6b46c1;
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.05em;
+  font-weight: 700;
+}
+
+.popup-body p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+  color: #423f3f;
+}
+/* portfolio */
+
+/* contact */
+.contact-astronaut {
+  background-color: white;
+  padding: 40px 20px;
+  min-height: 80vh;
+}
+
+.contact-content {
+  position: relative;
+  max-width: 90%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-left {
+  position: absolute;
+  right: 75%;
+  top: 65%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.contact-left img {
+  width: 35vw;
+  height: auto;
+}
+
+.contact-right {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+}
+
+.contact-right h2 {
+  font-size: 2.9em;
+  font-weight: 1000;
+  color: #341c44;
+  margin-bottom: 20px;
+}
+
+.contact-right h3 {
+  font-size: 1.2em;
+  color: #341c44;
+  margin-bottom: 60px;
+}
+
+.contact-form {
+  margin-bottom: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+  width: 82%;
+  margin: 0 auto 40px auto;
+}
+
+.form-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-fields input {
+  padding: 20px;
+  padding-left: 40px;
+  border: none;
+  border-radius: 25px;
+  background-color: #73607e;
+  font-size: 1em;
+  color: white;
+  font-weight: bold;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+}
+
+.form-fields input::placeholder {
+  color: white;
+  font-weight: bold;
+}
+
+.message-field textarea {
+  width: 100%;
+  height: 222px;
+  padding: 20px;
+  border: none;
+  border-radius: 25px;
+  background-color: #73607e;
+  font-size: 1em;
+  color: white;
+  font-weight: bold;
+  resize: none;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+}
+
+.message-field textarea::placeholder {
+  color: white;
+  font-weight: bold;
+}
+
+/* contact */
+/* Responsive pour paragraphe qui somme nous */
+
+@media screen and (max-width: 996px) {
+  .accueil-introduction-new {
+      flex-direction: column;
+      min-height: auto;
+      padding: 60px 20px;
+  }
+  
+  .astronaut-left {
+      position: static;
+      margin-bottom: 30px;
+  }
+  
+  .astronaut-right {
+      position: static;
+      margin-bottom: 30px;
+  }
+  
+}

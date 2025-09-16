@@ -1,0 +1,144 @@
+/* Section pourquoi un site est important */
+.important {
+  text-align: center; /* Centre le contenu global */
+  padding: 40px 20px;
+}
+.important h1{
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+
+.conteneur-box {
+  display: flex;
+  justify-content: center; /* Espace équilibré */
+  flex-wrap: nowrap; /* Passe en colonne si écran trop petit */
+  gap: 70px; /* Espace entre les box */
+  margin-bottom: 80px;
+}
+
+.box {
+  border:1px solid white ;
+  border-radius: 12px;
+  padding: 20px;
+  width: 23%; /* ✅ force 4 box côte à côte */
+  min-width: 220px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+.final-title {
+  text-align: center;
+  margin: 60px 0 20px;
+  font-size: 2.5em;
+}
+
+/* .carre-contenu {
+  border-right: 1px solid #8e86b5;
+  border-bottom: 1px solid #8e86b5;
+  padding: 50px;
+  width: 50%;
+  margin: auto;
+  margin-bottom: 80px;
+} */
+
+/* Section pourquoi un site est important */
+/* Section offre */
+.offre {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* espace entre les lignes */
+}
+
+.ligne {
+    display: grid;
+    grid-template-columns: 1fr 3fr auto; /* image - texte - icone */
+    align-items: center;
+    gap: 40px;
+    padding: 20px 0; /* espace vertical autour du contenu */
+    margin-bottom: 40px;
+    position: relative; /* nécessaire pour placer ::after */
+}
+.ligne::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    margin-top: 15px;
+    transform: translateX(-50%); /* centre horizontalement */
+    width: 40%;  /* largeur de la ligne */
+    border-bottom: 1px solid #fff; /* ligne blanche */
+}
+
+/* Supprimer le trait sur la dernière ligne */
+.ligne:last-child {
+    border-bottom: none;
+}
+
+.ligne img {
+    width: 100px;
+    height: auto;
+}
+
+.ligne div {
+    gap: 5px; /* petit espace entre h2 et p */
+}
+
+.ligne h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    text-align: left;
+}
+
+.ligne p {
+    margin: 5px 0 0;
+}
+
+/* Style du + */
+.plus {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+    border: 2px solid white;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.plus:hover {
+    background: white;
+    color: #01295b;
+}
+
+/* Section offre */
+/* Section site */
+table {
+  color: white;
+  text-align: center;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td,
+th {
+  padding: 15px;
+  border: 1px solid #a5b4fc;
+}
+
+td {
+  padding: 80px;
+}
+
+h2 {
+  margin-bottom: 80px;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
